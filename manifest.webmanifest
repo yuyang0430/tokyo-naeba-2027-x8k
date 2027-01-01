@@ -1,0 +1,18 @@
+{
+  "name": "2027 東京・苗場隨身手冊",
+  "short_name": "東京苗場2027",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#1E334A",
+  "theme_color": "#1E334A",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
