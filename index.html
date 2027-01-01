@@ -638,7 +638,7 @@
           <div class="kpi-val" id="tax-total-spent">¥0</div>
         </div>
         <div class="kpi-box amber">
-          <div class="kpi-label">預估可退回（達門檻）</div>
+          <div class="kpi-label">預估實退（扣手續費後）</div>
           <div class="kpi-val" id="tax-total-refund">¥0</div>
         </div>
       </div>
@@ -653,8 +653,19 @@
             <option value="10" selected>一般品 10%</option>
             <option value="8">食品等 8%</option>
           </select>
+          <select class="input" id="tax-channel" aria-label="通路手續費">
+            <option value="0" selected>0% 店（唐吉訶德/BicCamera/大國）</option>
+            <option value="3.3">松本清（扣稅金 3.3%）</option>
+            <option value="10">UNIQLO/GU（扣稅金 10%）</option>
+            <option value="23">百貨公司（約扣稅金 23%）</option>
+            <option value="15">其他/未公布（先估扣稅金 15%，以實退為準）</option>
+          </select>
+          <select class="input" id="tax-method" aria-label="退款方式">
+            <option value="card" selected>退信用卡（只扣店家一層）</option>
+            <option value="cash">機場領現金（再扣約 10%）</option>
+          </select>
         </div>
-        <div style="font-size:12px;color:var(--muted);margin-bottom:8px;" id="tax-preview">同店同日滿含稅 ¥5,500（未稅 ¥5,000）即可退稅</div>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:8px;" id="tax-preview">同店同日未稅滿 ¥5,000 即可退稅（10% 含稅 ¥5,500／食品含稅 ¥5,400）；各店手續費不同，預估已扣費</div>
         <button class="btn-primary" id="tax-add-btn" type="button">加入退稅記帳</button>
       </div>
 
@@ -672,9 +683,10 @@
       <div class="card" style="background:var(--bg);">
         <div style="font-size:13.5px;font-weight:800;color:var(--primary);margin-bottom:6px;">成田 T2 退稅機台速查（1/9 必看）</div>
         <div style="font-size:12.5px;line-height:1.6;">
-          <div><span class="badge b-warn">託運前</span> <strong>3F A 櫃檯旁</strong> 海關確認機台（05:30–23:00）</div>
-          <div><span class="badge b-navy">安檢前</span> <strong>3F G 櫃檯旁</strong> 現金退稅機（06:00–24:00）</div>
-          <div><span class="badge b-ok">安檢後</span> <strong>Gate 61 / 71</strong> 附近現金退稅機（24H）</div>
+          <div><span class="badge b-warn">託運前</span> <strong>T2 本館 3F 安檢前</strong> 海關確認（05:30–23:00），或連海關 Wi-Fi 用 Visit Japan Web 確認；綠燈放行、紅燈查驗商品</div>
+          <div><span class="badge b-navy">安檢前</span> Self Tax Refund 現金機 3F（06:00–24:00，<strong>不收 Global Blue 收據</strong>）</div>
+          <div><span class="badge b-ok">安檢後</span> Cash Japan 現金機 3F（24H）；領現金再扣約 10%</div>
+          <div style="margin-top:6px;"><strong>Ray 攻略：各店退稅手續費不一樣！</strong>百貨約扣稅金 23%、UNIQLO 10%、松本清 3.3%、唐吉訶德/BicCamera/大國 0%。PARCO 無統一櫃台、各櫃分開算門檻；百貨要購物當日去免稅櫃台登記。Global Blue 退卡用 JCB，台灣 Visa/Master 會被差匯率換台幣。消耗品拆開用掉整張收據作廢，要在日本用的另外結帳；整張收據商品全帶到機場、放行李上層。</div>
         </div>
         
       </div>
@@ -920,11 +932,11 @@
           title: 'Day 6｜澀谷 → 原宿 → 新宿一條線',
           stay: 'Mets Shibuya',
           items: [
-            { t: '08:30', d: 'WHITE GLASS COFFEE（距飯店 3 分）', n: '備選：喫茶サテラ布丁' },
-            { t: '11:00', d: '<strong>RURU SHIBUYA</strong> 流水桌 / 麵散烏龍麵 / 伊良可樂', n: '伊良可樂 13:00 開門' },
+            { t: '09:00', d: '<strong>Heckeln 布丁</strong>（西新橋，Tabelog 3.67）', n: '開門前到，只收現金，布丁中午前常售完；不要押 1/8' },
+            { t: '11:30', d: '<strong>麵散烏龍麵</strong>（Tabelog 3.57）先拿整理券 / 伊良可樂 13:00 開', n: 'RURU 流水桌 Tabelog 3.17 只當拍照體驗，排超過 30 分就砍' },
             { t: '14:00', d: '<strong>北村寫真機店＋Map Camera</strong>', n: '鏡頭與配件比台灣二手划算，可免稅' },
             { t: '15:40', d: '<strong>個人提醒：星宇 JX803 開放線上報到</strong>', n: '手機先報到選位' },
-            { t: '16:30', d: 'Beams Japan、伊勢丹、Alpen、UNIQLO 二手區' }
+            { t: '16:30', d: 'Beams Japan、伊勢丹、Alpen、UNIQLO 二手區', n: '新宿 CAFE AALIYA 法式吐司 Tabelog 3.75 順路；百貨退稅約扣稅金 23%，先領優待券' }
           ]
         },
         {
@@ -933,7 +945,7 @@
           stay: 'Mets Shibuya',
           items: [
             { t: '10:00', d: '<strong>Google 澀谷 Stream 辦公室參訪</strong>', n: '至 14:00；結束可順逛 Tower Records / 3COINS' },
-            { t: '14:30', d: '新橋 <strong>Heckeln</strong>（15:00 打烊，只收現金）', n: '順路銀座 Tricolore / 東京車站 DEPOT（純無現金）' },
+            { t: '14:30', d: '銀座 <strong>Tricolore</strong>（Tabelog 3.75）→ 東京車站 <strong>DEPOT 布丁</strong>（3.66）', n: 'Heckeln 已改排 1/7 早上；伴手禮集中一家買滿未稅 ¥5,000，食品退稅效益低' },
             { t: '19:30', d: '<strong>行李秤重與退稅品集中打包</strong>', n: '星宇託運限 23kg；退稅品整張收據備查' }
           ]
         },
@@ -944,7 +956,7 @@
           items: [
             { t: '10:45', d: 'Mets 澀谷退房，步行至 N\'EX 月台' },
             { t: '11:44', d: '<strong>N\'EX 23</strong>（與芷筠同行）', n: '免取票刷 Suica 扣基本運賃 (~¥1,600)' },
-            { t: '12:55', d: '<strong>先辦海關退稅，再託運！</strong>', n: '3F A 櫃檯旁確認機台；現金至 G 櫃檯' },
+            { t: '12:55', d: '<strong>先辦海關退稅，再託運！</strong>', n: 'T2 3F 安檢前海關確認；領現金分清退稅公司再選機台' },
             { t: '15:40', d: '星宇 <strong>JX803</strong> 起飛返台', n: '18:45 抵台北桃園 T1' }
           ]
         }
@@ -983,27 +995,28 @@
           steps: [
             { id: 't13', title: '10:45 退房進 N\'EX 月台', sub: '刷 Suica 扣基本運賃 (~¥1,600)' },
             { id: 't14', title: '11:44 搭 N\'EX 23', sub: '12:54 抵達機場第 2 候機樓' },
-            { id: 't15', title: '託運前先到 3F A 櫃檯退稅確認', sub: '帶護照＋整張收據與免稅品' },
-            { id: 't16', title: '星宇託運 → 安檢 → JX803 登機', sub: '安檢後 Gate 61/71 可領退稅現金' }
+            { id: 't15', title: '託運前先到 T2 3F 安檢前海關退稅確認', sub: '帶護照＋整張收據與免稅品，放行李上層' },
+            { id: 't16', title: '星宇託運 → 安檢 → JX803 登機', sub: '安檢後 Cash Japan 可領退稅現金（再扣約 10%）' }
           ]
         }
       ];
 
       const SPOTS = [
-        { id: 's1', cat: ['布丁', '銀座・車站'], name: 'Heckeln', meta: '新橋（1/8）｜09:00–15:00（休三六日）｜經典昭和硬布丁', tag: '只收現金', tagCls: 'b-warn' },
-        { id: 's2', cat: ['布丁', '銀座・車站'], name: 'DEPOT', meta: '東京車站（1/8）｜昭和布丁約 ¥550、濃焦糖', tag: '純無現金', tagCls: 'b-navy' },
+        { id: 's1', cat: ['布丁', '銀座・車站'], name: 'Heckeln', meta: '新橋（改排 1/7 早上）｜Tabelog 3.67｜09:00–15:00（休三六日）｜布丁中午前常售完', tag: '只收現金', tagCls: 'b-warn' },
+        { id: 's2', cat: ['布丁', '銀座・車站'], name: 'DEPOT', meta: '東京車站（1/8）｜Tabelog 3.66｜昭和布丁約 ¥750、07:00 就開', tag: '純無現金', tagCls: 'b-navy' },
         { id: 's3', cat: ['布丁', '銀座・車站'], name: 'MARLOWE', meta: '銀座 / 東京車站｜大人系大份量布丁約 ¥900', tag: '適合分食', tagCls: 'b-amber' },
         { id: 's4', cat: ['布丁', '上野'], name: 'Egg Baby / 治一郎', meta: '上野 / 東京｜硬布丁 ¥500・治一郎綿密 ¥470', tag: '布丁巡禮', tagCls: 'b-amber' },
-        { id: 's5', cat: ['上野'], name: 'Tokyo Monja Club Odashi', meta: '上野（1/2 晚備選）｜店員幫忙煎文字燒', tag: '免動手', tagCls: 'b-ok' },
+        { id: 's5', cat: ['上野'], name: 'Tokyo Monja Club Odashi', meta: '上野（1/2 晚餐）｜Tabelog 3.35｜店員幫煎；新年熱門先訂位（日文版 Tabelog 免費需電話認證）', tag: '免動手', tagCls: 'b-ok' },
         { id: 's6', cat: ['澀谷'], name: 'PARCO 6F 任天堂東京', meta: '澀谷（1/6）｜皮克敏專區、寶可夢、JUMP', tag: '必逛', tagCls: 'b-navy' },
-        { id: 's7', cat: ['澀谷'], name: 'RURU SHIBUYA', meta: '澀谷（1/7）｜流水桌抹茶/起司蛋糕 ¥1,950｜11:00 開', tag: '早排', tagCls: 'b-warn' },
+        { id: 's7', cat: ['澀谷'], name: 'RURU SHIBUYA', meta: '澀谷（1/7）｜Tabelog 3.17 拍照體驗｜流水桌 ¥1,950｜排超過 30 分就砍', tag: '早排', tagCls: 'b-warn' },
         { id: 's8', cat: ['澀谷', '布丁'], name: '喫茶サテラ', meta: '澀谷（1/7 備選）｜煉乳風人氣布丁', tag: '順路備選', tagCls: 'b-amber' },
         { id: 's9', cat: ['澀谷'], name: 'WHITE GLASS COFFEE', meta: '澀谷（1/7 晨）｜08:00 開，距 Mets 步行 3 分', tag: '近飯店', tagCls: 'b-ok' },
-        { id: 's10', cat: ['原宿・新宿'], name: '麵散 Menchirashi', meta: '原宿（1/7）｜奶油培根蛋黃烏龍麵 ¥1,000', tag: '掃碼候位', tagCls: 'b-warn' },
-        { id: 's11', cat: ['原宿・新宿'], name: '伊良可樂 Iyoshi Cola', meta: '神宮前（1/7）｜13:00–19:00｜手工漢方香料可樂', tag: '¥600–700', tagCls: 'b-amber' },
-        { id: 's12', cat: ['原宿・新宿'], name: '北村寫真機店＋Map Camera', meta: '新宿（1/7）｜新舊機身鏡頭免稅，配件比台灣划算', tag: '免稅必逛', tagCls: 'b-navy' },
+        { id: 's10', cat: ['原宿・新宿'], name: '麵散 Menchirashi', meta: '原宿（1/7）｜Tabelog 3.57 ✅｜奶油培根蛋黃烏龍麵 ¥1,000｜先拿整理券', tag: '掃碼候位', tagCls: 'b-warn' },
+        { id: 's11', cat: ['原宿・新宿'], name: '伊良可樂 Iyoshi Cola', meta: '神宮前（1/7）｜Tabelog 3.44｜13:00–19:00｜僅非現金支付', tag: '¥600–700', tagCls: 'b-amber' },
+        { id: 's12', cat: ['原宿・新宿'], name: '北村寫真機店＋Map Camera', meta: '新宿（1/7）｜JPrefund 退稅需自行上網登記，實退以登記畫面為準；大額先和 BicCamera 0% 比價', tag: '免稅必逛', tagCls: 'b-navy' },
         { id: 's13', cat: ['原宿・新宿'], name: 'UNIQLO 新宿三丁目二手區', meta: '新宿（1/7）｜挖寶 ¥500 起', tag: '高 CP', tagCls: 'b-ok' },
-        { id: 's14', cat: ['銀座・車站'], name: 'Tricolore 1936', meta: '銀座 5-9-17（1/8）｜08:00–19:00（休二）｜桌邊現拉歐蕾', tag: '老喫茶', tagCls: 'b-amber' }
+        { id: 's15', cat: ['原宿・新宿'], name: 'CAFE AALIYA', meta: '新宿三丁目（1/7）｜Tabelog 3.75 ✅｜法式吐司名店，僅 1/1 休', tag: 'Ray 門檻過', tagCls: 'b-ok' },
+        { id: 's14', cat: ['銀座・車站'], name: 'Tricolore 1936', meta: '銀座 5-9-17（1/8）｜Tabelog 3.75 ✅｜08:00–19:00（休二）｜桌邊現拉歐蕾', tag: '老喫茶', tagCls: 'b-amber' }
       ];
 
       const FINAL_CHECKS = [
@@ -1118,14 +1131,18 @@
       const storeInput = document.getElementById('tax-store');
       const dateInput = document.getElementById('tax-date');
       const rateInput = document.getElementById('tax-rate');
+      const channelInput = document.getElementById('tax-channel');
+      const methodInput = document.getElementById('tax-method');
       const previewEl = document.getElementById('tax-preview');
       const jstToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
       dateInput.value = jstToday();
       const refundOf = (amount, rate) => Math.round(amount * rate / (100 + rate));
+      const netRefundOf = (r) => { let v = refundOf(r.amount, r.rate || 10) * (1 - (Number(r.fee) || 0) / 100); if (r.method === 'cash') v *= 0.9; return Math.round(v); };
+      const untaxedOf = r => r.amount * 100 / (100 + (r.rate || 10));
       const groupKey = r => (r.store || '').trim().toLowerCase() + '|' + (r.date || '');
       function groupTotals() {
         const g = {};
-        receipts.forEach(r => { const k = groupKey(r); g[k] = (g[k] || 0) + r.amount; });
+        receipts.forEach(r => { const k = groupKey(r); g[k] = (g[k] || 0) + untaxedOf(r); });
         return g;
       }
       function updatePreview() {
@@ -1133,17 +1150,18 @@
         const rate = Number(rateInput.value) || 10;
         const store = (storeInput.value || '').trim();
         const date = dateInput.value || jstToday();
-        if (val <= 0) { previewEl.textContent = '同店同日滿含稅 ¥5,500（未稅 ¥5,000）即可退稅'; return; }
+        if (val <= 0) { previewEl.textContent = '同店同日未稅滿 ¥5,000 即可退稅（10% 含稅 ¥5,500／食品含稅 ¥5,400）；各店手續費不同，預估已扣費'; return; }
         const sameDay = receipts.filter(r => groupKey(r) === store.toLowerCase() + '|' + date)
-                                .reduce((a, r) => a + r.amount, 0);
-        const total = sameDay + val;
-        if (total < 5500) {
-          previewEl.textContent = `同店同日累計 ¥${total.toLocaleString()}，未達門檻（還差 ¥${(5500 - total).toLocaleString()}）`;
+                                .reduce((a, r) => a + untaxedOf(r), 0);
+        const total = sameDay + val * 100 / (100 + rate);
+        if (total < 5000) {
+          previewEl.textContent = `同店同日未稅累計 ¥${Math.round(total).toLocaleString()}，未達門檻（未稅還差 ¥${Math.ceil(5000 - total).toLocaleString()}）`;
         } else {
-          previewEl.textContent = `同店同日累計 ¥${total.toLocaleString()} 已達門檻，本筆預估退稅約 ¥${refundOf(val, rate).toLocaleString()}（${rate}%）`;
+          const net = netRefundOf({ amount: val, rate, fee: Number(channelInput.value) || 0, method: methodInput.value });
+          previewEl.textContent = `同店同日未稅累計 ¥${Math.round(total).toLocaleString()} 已達門檻，本筆扣手續費後預估實退約 ¥${net.toLocaleString()}`;
         }
       }
-      [amtInput, storeInput, dateInput, rateInput].forEach(el => el.addEventListener('input', updatePreview));
+      [amtInput, storeInput, dateInput, rateInput, channelInput, methodInput].forEach(el => el.addEventListener('input', updatePreview));
 
       function renderReceipts() {
         const list = document.getElementById('tax-list');
@@ -1155,8 +1173,8 @@
           list.innerHTML = '';
           receipts.forEach(r => {
             const rate = r.rate || 10;
-            const refund = refundOf(r.amount, rate);
-            const eligible = groups[groupKey(r)] >= 5500;
+            const refund = netRefundOf(r);
+            const eligible = groups[groupKey(r)] >= 5000;
             totalSpent += r.amount;
             if (eligible) totalRefund += refund;
             const row = document.createElement('div');
@@ -1164,7 +1182,7 @@
             row.innerHTML = `
               <div>
                 <div style="font-weight:700;color:var(--primary-deep);">${r.store}</div>
-                <div style="font-size:11.5px;color:var(--muted);">${r.date || ''}｜含稅 ¥${r.amount.toLocaleString()}（${rate}%）｜${eligible ? '預估退 <strong style="color:var(--accent);">¥' + refund.toLocaleString() + '</strong>' : '<span style="color:var(--warn);">同店同日 ¥' + groups[groupKey(r)].toLocaleString() + ' 未達門檻</span>'}</div>
+                <div style="font-size:11.5px;color:var(--muted);">${r.date || ''}｜含稅 ¥${r.amount.toLocaleString()}（${rate}%）｜${eligible ? '預估退 <strong style="color:var(--accent);">¥' + refund.toLocaleString() + '</strong>' : '<span style="color:var(--warn);">同店同日未稅 ¥' + Math.round(groups[groupKey(r)]).toLocaleString() + ' 未達門檻</span>'}</div>
               </div>
               <div style="display:flex;gap:5px;flex-shrink:0;">
                 <button class="btn-mini ${r.qr ? 'qr-ok' : ''}" type="button">${r.qr ? '已掃 QR' : '掃 QR?'}</button>
@@ -1185,7 +1203,7 @@
         const store = (storeInput.value || '').trim();
         const amount = Math.round(Number(amtInput.value) || 0);
         if (!store || amount <= 0) { showToast('請填寫店名與含稅金額'); return; }
-        receipts.unshift({ id: Date.now(), store, amount, rate: Number(rateInput.value) || 10, date: dateInput.value || jstToday(), qr: false });
+        receipts.unshift({ id: Date.now(), store, amount, rate: Number(rateInput.value) || 10, fee: Number(channelInput.value) || 0, method: methodInput.value, date: dateInput.value || jstToday(), qr: false });
         saveState('receipts', receipts);
         amtInput.value = '';
         updatePreview();
